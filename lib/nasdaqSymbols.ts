@@ -1,0 +1,23 @@
+export const NASDAQ_SYMBOLS = [
+    "AAPL","MSFT","NVDA","AMZN","GOOGL","META","TSLA","AVGO","COST","NFLX",
+    "AMD","ADBE","PEP","CSCO","TMUS","INTU","QCOM","AMAT","TXN","INTC",
+    "MU","ADI","LRCX","KLAC","MRVL","MCHP","NXPI","ON","SWKS","MPWR",
+    "CRWD","PANW","ZS","OKTA","DDOG","SNOW","NET","MDB","PLTR","TEAM",
+    "WDAY","ADSK","FTNT","CDNS","ANSS","ORCL","IBM","SAP","SHOP","SQ",
+    "PYPL","COIN","ROKU","UBER","LYFT","ABNB","BKNG","EXPE","TRIP","DOCU",
+    "ZM","TWLO","FSLY","SPOT","PINS","SNAP","TTD","RBLX","EA",
+    "ATVI","TTWO","U","MTCH","BIDU","JD","PDD","BABA","NTES","TME",
+    "SE","MELI","GRAB","NIO","XPEV","LI","RIVN","LCID","F","GM",
+    "TSM","ASML","UMC","SMCI","ARM","CRUS","LSCC",
+    "AMGN","GILD","REGN","VRTX","BIIB","ILMN","MRNA","BNTX","NVAX","DXCM",
+    "ISRG","IDXX","ALGN","ZTS",
+    "KO","MDLZ","KHC","GIS","SBUX","MCD","YUM","CMG","DPZ",
+    "HD","LOW","TGT","WMT","DG","DLTR","ROST","TJX","ULTA",
+    "BA","LMT","RTX","NOC","GD","HON","GE","CAT","DE","ETN",
+    "NEE","DUK","SO","AEP","EXC","XEL","ED","D","PEG","EIX",
+    "XOM","CVX","COP","PSX","VLO","SLB","HAL","EOG","OXY","MPC",
+    "JPM","BAC","WFC","C","GS","MS","SCHW","BLK","SPGI","ICE",
+    "V","MA","AXP","COF","DFS","ALL","AIG","TRV","MET",
+    "CSX","NSC","UNP","FDX","UPS","DAL","UAL","LUV","AAL","JBHT",
+    "DIS","CMCSA","CHTR","FOX","PARA","WBD"
+    ];
